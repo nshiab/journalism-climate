@@ -1,4 +1,4 @@
-[**Journalism Climate v1.0.15**](../index.md)
+[**Journalism Climate v1.0.16**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getEnvironmentCanadaRecords**\<`T`\>(`locations`, `variable`, `dateRange`, `options?`): `Promise`\<(`T` & `object`)[]\>
 
-Defined in: [getEnvironmentCanadaRecords.ts:102](https://github.com/nshiab/journalism-climate/blob/v1.0.15/src/climate/getEnvironmentCanadaRecords.ts#L102)
+Defined in: [getEnvironmentCanadaRecords.ts:102](https://github.com/nshiab/journalism-climate/blob/v1.0.16/src/climate/getEnvironmentCanadaRecords.ts#L102)
 
 Retrieves historical weather records from Environment and Climate Change Canada for specified locations and date ranges. This function fetches extreme weather records (daily maximum temperatures, precipitation, or snowfall) from the closest weather stations to your provided coordinates.
 
