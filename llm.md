@@ -72,6 +72,8 @@ Climate calculations and historical weather records.
 
 > **getEnvironmentCanadaRecords**\<`T`\>(`locations`, `variable`, `dateRange`, `options?`): `Promise`\<(`T` & `object`)[]\>
 
+Defined in: [getEnvironmentCanadaRecords.ts:102](https://github.com/nshiab/journalism-climate/blob/v1.0.15/src/climate/getEnvironmentCanadaRecords.ts#L102)
+
 Retrieves historical weather records from Environment and Climate Change Canada for specified locations and date ranges. This function fetches extreme weather records (daily maximum temperatures, precipitation, or snowfall) from the closest weather stations to your provided coordinates.
 
 The function uses Environment Canada's Long-Term Climate Extremes (LTCE) API to find the nearest weather stations that have recorded the specified weather variable, then retrieves the historical record values for each day in your specified date range.
@@ -205,6 +207,8 @@ console.table(significantSnow);
 
 > **getHumidex**(`temperature`, `humidity`): `number`
 
+Defined in: [getHumidex.ts:28](https://github.com/nshiab/journalism-climate/blob/v1.0.15/src/climate/getHumidex.ts#L28)
+
 Calculates the humidex factor in Celsius based on the given temperature in Celsius and humidity percentage.
 
 If the calculated humidex is less than the provided temperature, the temperature itself is returned.
@@ -254,6 +258,8 @@ If the humidity value is not within the valid range of 0 to 100.
 ### getSeason()
 
 > **getSeason**(`options?`): `"winter"` \| `"spring"` \| `"summer"` \| `"fall"`
+
+Defined in: [getSeason.ts:50](https://github.com/nshiab/journalism-climate/blob/v1.0.15/src/climate/getSeason.ts#L50)
 
 Determines the current season based on a given date, hemisphere, and season type. This function provides flexibility by allowing you to specify the exact date, the hemisphere (Northern or Southern), and the method of season calculation (astronomical or meteorological). By default, it uses the current date, the Northern Hemisphere, and astronomical seasons.
 
