@@ -1,4 +1,4 @@
-[**Journalism Climate v1.0.16**](../index.md)
+[**Journalism Climate v1.0.17**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getHumidex**(`temperature`, `humidity`): `number`
 
-Defined in: [getHumidex.ts:28](https://github.com/nshiab/journalism-climate/blob/v1.0.16/src/climate/getHumidex.ts#L28)
+Defined in: [getHumidex.ts:28](https://github.com/nshiab/journalism-climate/blob/v1.0.17/src/climate/getHumidex.ts#L28)
 
 Calculates the humidex factor in Celsius based on the given temperature in Celsius and humidity percentage.
 

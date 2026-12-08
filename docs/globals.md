@@ -1,8 +1,8 @@
-[**Journalism Climate v1.0.16**](index.md)
+[**Journalism Climate v1.0.17**](index.md)
 
 ***
 
-# Journalism Climate v1.0.16
+# Journalism Climate v1.0.17
 
 Climate calculations and historical weather records.
 

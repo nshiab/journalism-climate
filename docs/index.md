@@ -1,4 +1,4 @@
-**Journalism Climate v1.0.16**
+**Journalism Climate v1.0.17**
 
 ***
 
